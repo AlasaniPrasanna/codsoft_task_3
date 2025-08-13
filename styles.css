@@ -1,0 +1,22 @@
+body
+{
+background: light gray;
+font family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+}
+.title
+{
+text-align: center;
+color: dark blue;
+letter-spacing: 2px;
+border-bottom: 2px solid gray;
+margin-bottom: 22px;
+}
+description
+{
+font-size: 2cm;
+color: black;
+margin-bottom: 20px;
+text-align: center;
+}
